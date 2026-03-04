@@ -2,26 +2,21 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    domains: [
-      "placehold.co",
-      "thevirtualinstructor.com",
-      "your-cdn.com",
-      "img.freepik.com",
-      "img.youtube.com",
-      "i.ytimg.com",
-      "www.youtube.com",
-      "youtu.be",
-      "youtube-nocookie.com",
-      "youtube.googleapis.com",
-      "youtube.gstatic.com",
-      "cdn.jsdelivr.net",
-      "cdn.plyr.io",
-    ],
     remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "res.cloudinary.com",
-      },
+      { protocol: "https", hostname: "placehold.co" },
+      { protocol: "https", hostname: "thevirtualinstructor.com" },
+      { protocol: "https", hostname: "your-cdn.com" },
+      { protocol: "https", hostname: "img.freepik.com" },
+      { protocol: "https", hostname: "img.youtube.com" },
+      { protocol: "https", hostname: "i.ytimg.com" },
+      { protocol: "https", hostname: "www.youtube.com" },
+      { protocol: "https", hostname: "youtu.be" },
+      { protocol: "https", hostname: "youtube-nocookie.com" },
+      { protocol: "https", hostname: "youtube.googleapis.com" },
+      { protocol: "https", hostname: "youtube.gstatic.com" },
+      { protocol: "https", hostname: "cdn.jsdelivr.net" },
+      { protocol: "https", hostname: "cdn.plyr.io" },
+      { protocol: "https", hostname: "res.cloudinary.com" },
     ],
   },
 };
